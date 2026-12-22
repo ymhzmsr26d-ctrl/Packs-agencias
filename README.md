@@ -33,3 +33,7 @@ npm run demo                                # regenera comercial/demo.html
 
 Sin claves de WhatsApp funciona en modo simulado: registra los mensajes y no envía nada.
 Para poner en marcha a un cliente real, sigue `comercial/alta-cliente.md`.
+
+## Otro proyecto en este repositorio
+
+`vuelos/` es una aplicación independiente: buscador de vuelos con avisos de bajada de precio e itinerarios. Tiene su propio README.
