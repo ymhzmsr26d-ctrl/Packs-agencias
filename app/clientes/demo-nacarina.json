@@ -1,0 +1,50 @@
+{
+  "id": "demo-nacarina",
+  "demo": true,
+  "nombre": "Clínica Nacarina",
+  "tipo": "MedicalClinic",
+  "ciudad": "Valencia",
+  "titular": "Medicina estética que se nota sin que se note",
+  "entradilla": "Tratamientos faciales, corporales y láser en Valencia, con valoración médica antes de empezar. Elige hora ahora mismo, sin llamar.",
+  "descripcionSeo": "Clínica de medicina estética y láser en Valencia. Valoración médica previa, precios claros y cita online a cualquier hora.",
+  "zonaHoraria": "Europe/Madrid",
+  "telefono": "+34 600 000 000",
+  "whatsapp": "34600000000",
+  "email": "hola@ejemplo.es",
+  "direccion": "Calle de Ejemplo 12, 46000 Valencia",
+  "comoLlegar": "Junto al metro, con aparcamiento público a dos minutos.",
+  "mapa": "https://www.google.com/maps/search/?api=1&query=Valencia",
+  "enlaceResena": "https://search.google.com/local/writereview?placeid=TU_PLACE_ID",
+  "tema": { "principal": "#4b1232", "suave": "#f6e3df", "acento": "#f0502e", "tinta": "#2b0d1e" },
+  "imagenes": {
+    "portada": "tratamiento.jpg", "portadaAlt": "Paciente tumbada durante un tratamiento facial",
+    "centro": "recepcion.jpg", "centroAlt": "Recepción de la clínica con mostrador curvo y butaca granate",
+    "detalle": "nacar.jpg", "detalleAlt": "Sérum y concha de nácar sobre piedra rosada"
+  },
+  "horario": { "1": ["10:00-14:00", "16:00-20:00"], "2": ["10:00-14:00", "16:00-20:00"], "3": ["10:00-14:00", "16:00-20:00"], "4": ["10:00-14:00", "16:00-20:00"], "5": ["10:00-15:00"], "6": ["10:00-13:00"] },
+  "cerrado": ["2026-12-25", "2027-01-01", "2027-01-06"],
+  "profesionales": [
+    { "id": "medica", "nombre": "Dra. Irene Soler", "cargo": "Médica estética", "bio": "Hace las valoraciones y todos los tratamientos médicos.", "tratamientos": ["valoracion", "arrugas-expresion", "acido-hialuronico"], "horario": { "1": ["10:00-14:00"], "2": ["16:00-20:00"], "3": ["10:00-14:00", "16:00-20:00"], "4": ["16:00-20:00"], "5": ["10:00-15:00"] } },
+    { "id": "laser", "nombre": "Paula Ferrer", "cargo": "Técnica láser", "bio": "Ajusta el láser a cada piel y fototipo.", "tratamientos": ["laser-axilas", "laser-piernas", "radiofrecuencia"] },
+    { "id": "facial", "nombre": "Nuria Campos", "cargo": "Esteticista facial", "bio": "Limpiezas, peelings y cuidado de la piel.", "tratamientos": ["limpieza-facial", "peeling", "radiofrecuencia"] }
+  ],
+  "tratamientos": [
+    { "id": "valoracion", "nombre": "Valoración médica", "grupo": "Para empezar", "precio": 0, "duracion": 30, "descripcion": "Vemos tu caso, resolvemos dudas y te damos presupuesto por escrito. Sin compromiso.", "claves": ["valoracion", "primera visita", "consulta"] },
+    { "id": "limpieza-facial", "nombre": "Limpieza facial profunda", "grupo": "Rostro", "precio": 65, "duracion": 60, "limpieza": 10, "repetirDias": 60, "descripcion": "Extracción, exfoliación y mascarilla según tu tipo de piel.", "claves": ["limpieza", "facial", "puntos negros"] },
+    { "id": "peeling", "nombre": "Peeling químico", "grupo": "Rostro", "precio": 90, "duracion": 45, "limpieza": 10, "repetirDias": 30, "descripcion": "Para textura irregular y manchas superficiales. Requiere evitar el sol unos días.", "claves": ["peeling", "manchas"] },
+    { "id": "arrugas-expresion", "nombre": "Arrugas de expresión", "grupo": "Rostro", "precio": 290, "duracion": 30, "limpieza": 10, "repetirDias": 150, "descripcion": "Frente, entrecejo y patas de gallo. Lo realiza siempre la médica, con valoración previa.", "claves": ["arrugas", "entrecejo", "botox"] },
+    { "id": "acido-hialuronico", "nombre": "Ácido hialurónico", "grupo": "Rostro", "precio": 320, "duracion": 45, "limpieza": 15, "descripcion": "Labios, pómulos o surcos. Lo realiza siempre la médica, con valoración previa.", "claves": ["hialuronico", "labios", "relleno"] },
+    { "id": "laser-axilas", "nombre": "Láser axilas", "grupo": "Depilación láser", "precio": 35, "duracion": 15, "limpieza": 5, "repetirDias": 45, "descripcion": "Precio por sesión, sin bonos obligatorios.", "claves": ["laser", "depilacion", "axilas"] },
+    { "id": "laser-piernas", "nombre": "Láser piernas completas", "grupo": "Depilación láser", "precio": 95, "duracion": 60, "limpieza": 10, "repetirDias": 45, "descripcion": "Precio por sesión, sin bonos obligatorios.", "claves": ["piernas", "laser piernas", "depilacion piernas"] },
+    { "id": "radiofrecuencia", "nombre": "Radiofrecuencia corporal", "grupo": "Cuerpo", "precio": 80, "duracion": 45, "limpieza": 10, "repetirDias": 21, "descripcion": "Calor controlado para la flacidez de abdomen, brazos o muslos.", "claves": ["radiofrecuencia", "flacidez", "reafirmar"] }
+  ],
+  "preguntas": [
+    { "p": "¿Dónde estáis y cómo llego?", "corto": "Dónde estáis", "r": "Estamos en Calle de Ejemplo 12, en Valencia, junto al metro. Hay aparcamiento público a dos minutos.", "claves": ["donde estais", "direccion", "llegar", "parking", "aparcar", "metro"] },
+    { "p": "¿Qué horario tenéis?", "corto": "Horario", "r": "De lunes a jueves de 10 a 14 y de 16 a 20 h, viernes de 10 a 15 h y sábados de 10 a 13 h. Por aquí puedes reservar a cualquier hora.", "claves": ["horario", "abris", "abierto", "cerrais", "a que hora"] },
+    { "p": "¿Duelen los tratamientos?", "corto": "¿Duele?", "r": "Depende de la zona y de cada persona. La mayoría se describen como molestias breves, y usamos frío o crema anestésica cuando conviene. En la valoración te lo explicamos para tu caso.", "claves": ["duele", "dolor", "dolera", "anestesia"] },
+    { "p": "¿Cómo se paga?", "corto": "Formas de pago", "r": "En la clínica, con tarjeta, efectivo o Bizum. No pedimos nada por adelantado para reservar.", "claves": ["pagar", "pago", "financia", "tarjeta", "bizum", "plazos"] },
+    { "p": "¿Y si estoy embarazada o en lactancia?", "corto": "Embarazo y lactancia", "r": "Varios tratamientos no se realizan durante el embarazo o la lactancia. No reserves sin consultarlo antes: deja un aviso y te responde la doctora.", "claves": ["embaraz", "lactancia", "dando el pecho"] },
+    { "p": "¿Puedo cambiar o cancelar mi cita?", "corto": "Cambios de cita", "r": "Sí, desde este chat o desde el WhatsApp de recordatorio. Si nos avisas con 24 horas, podemos ofrecer el hueco a otra persona.", "claves": ["politica de cancelacion", "penaliza"] }
+  ],
+  "legal": { "titular": "Clínica Nacarina (empresa ficticia de demostración)", "nif": "B00000000", "domicilio": "Calle de Ejemplo 12, 46000 Valencia", "registroSanitario": "0000 (ejemplo)", "email": "privacidad@ejemplo.es" }
+}

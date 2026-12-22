@@ -1,0 +1,15 @@
+{
+  "name": "pack-clinicas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web, chatbot de reservas, recordatorios, reseñas y panel para clínicas y centros con cita previa",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/servidor/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test",
+    "cliente": "node scripts/nuevo-cliente.js",
+    "plantillas": "node scripts/crear-plantillas.js",
+    "demo": "node scripts/construir-demo.js"
+  }
+}
