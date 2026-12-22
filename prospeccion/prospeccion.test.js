@@ -8,6 +8,13 @@ test('una web floja puntúa alto y una completa, bajo', () => {
   assert.ok(mala.necesidad >= 85, String(mala.necesidad)); assert.equal(buena.necesidad, 0); assert.deepEqual(buena.señales.reserva, ['Booksy']);
   assert.equal(analizar("<script>fbq('init','1')</script>", { url: 'https://c.es' }).anuncia, true);
 });
+test('detecta webs caídas, asistentes propios y WhatsApp con Joinchat', () => {
+  const s = h => analizar(h, { url: 'https://a.es' }).señales;
+  assert.equal(s('<h1>Congratulations, the site is created successfully!</h1>').caida, true);
+  assert.deepEqual(s('<a href="#">Reservar por IA</a>').chat, ['Asistente propio']);
+  assert.deepEqual(s('<div data-x="Chatbot conversation"></div><script>"chatbot"</script>').chat, []);
+  assert.equal(s('<div class="joinchat"></div>').whatsapp, true);
+});
 test('agrupa anuncios por página sin duplicar y saca la web', () => {
   const a = { id: '1', page_id: 'p', page_name: 'Clínica X', ad_delivery_start_time: '2026-12-01', ad_creative_link_captions: ['www.clinicax.es/promo'], eu_total_reach: 10 };
   const [p] = agrupar([a, a, { ...a, id: '2', ad_creative_link_captions: ['wa.me'] }], Date.parse('2026-12-22'));

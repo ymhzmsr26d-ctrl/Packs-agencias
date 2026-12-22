@@ -25,8 +25,8 @@ Crea `anunciantes.csv` ordenado: anuncios activos, días anunciándose, a dónde
 
 ## Cómo se puntúa
 
-La necesidad va de 0 a 100: sin reserva online (30), sin asistente (15), sin versión móvil (15), sin WhatsApp (10), sin https (10), lentitud (7) y fallos de posicionamiento o legales. Pagar anuncios suma prioridad.
+La necesidad va de 0 a 100: web caída o sin terminar (20), sin reserva online (30), sin asistente (15), sin versión móvil (15), sin WhatsApp (10), sin https (10), lentitud (7) y fallos de posicionamiento o legales. Pagar anuncios suma prioridad.
 
 Es una criba automática. **Comprueba cada fallo tú mismo antes de llamar**: algunas webs cargan el chat o la reserva después y pueden no detectarse. Tener el píxel de Meta indica que anuncian o anunciaron, no que lo hagan hoy.
 
-`candidatos.csv` es una lista inicial sacada de búsquedas públicas (22/12/2026), **sin comprobar si tienen anuncios activos**.
+`objetivos.md` tiene los cinco centros a los que llamar primero y `candidatos-auditados.csv`, el detalle de todos. Las webs se revisaron el 22/12/2026, **sin comprobar si tienen anuncios activos**.

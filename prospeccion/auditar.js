@@ -11,14 +11,18 @@ const cual = (tabla, h) => Object.entries(tabla).filter(([, re]) => re.test(h)).
 export function analizar(html, { url, ms = 0, bytes = html.length }) {
   const texto = html.replace(/<(script|style|noscript)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ');
   const reserva = cual(RESERVA, html), chat = cual(CHAT, html), anios = [...texto.matchAll(/(?:©|copyright)[^\d]{0,20}(?:20\d\d\s*[-–]\s*)?(20\d\d)/gi)].map(m => +m[1]);
+  if (!chat.length && /chatbot|asistente (virtual|ia\b|con ia\b)|reserv\w* (por|con) ia\b/i.test(texto)) chat.push('Asistente propio');
+  // Muchas webs caídas responden 200 con la página de fábrica del servidor.
+  const caida = texto.trim().length < 1500 && /site is created successfully|index of \/|apache2? .{0,20}default page|welcome to nginx|en construcci[oó]n|under construction|coming soon|pr[oó]ximamente|domain is parked|dominio aparcado/i.test(texto);
   const s = {
     https: url.startsWith('https:'), movil: /<meta[^>]+name=["']?viewport/i.test(html), titulo: (html.match(/<title[^>]*>([^<]*)/i)?.[1] ?? '').trim(), descripcion: /<meta[^>]+name=["']description["'][^>]+content=["'][^"']{40,}/i.test(html) || /<meta[^>]+content=["'][^"']{40,}["'][^>]+name=["']description/i.test(html),
-    reserva, chat, whatsapp: /wa\.me\/|api\.whatsapp\.com|whatsapp:\/\/|web\.whatsapp\.com/i.test(html), formulario: /<form[^>]*>[\s\S]*?(type=["']?(tel|email)|name=["'][^"']*(tel|phone|mail))/i.test(html), llamar: /href=["']tel:/i.test(html),
+    reserva, chat, caida, whatsapp: /joinchat|wa\.me\/|api\.whatsapp\.com|whatsapp:\/\/|web\.whatsapp\.com/i.test(html), formulario: /<form[^>]*>[\s\S]*?(type=["']?(tel|email)|name=["'][^"']*(tel|phone|mail))/i.test(html), llamar: /href=["']tel:/i.test(html),
     pixelMeta: /fbevents\.js|fbq\s*\(\s*["']init|facebook\.com\/tr\?/i.test(html), googleAds: /["'/=]AW-\d+|googleadservices/i.test(html), gtm: /googletagmanager\.com\/gtm\.js|GTM-[A-Z0-9]{4,}/i.test(html), datosEstructurados: /application\/ld\+json/i.test(html),
     avisoLegal: /aviso[\s-]*legal/i.test(html), privacidad: /privacidad|privacy/i.test(html), cookies: /cookie/i.test(html), gestor: /wp-content/i.test(html) ? 'WordPress' : /wix(static|site)/i.test(html) ? 'Wix' : /squarespace/i.test(html) ? 'Squarespace' : /shopify/i.test(html) ? 'Shopify' : '', anio: anios.length ? Math.max(...anios) : 0, ms, kb: Math.round(bytes / 1024),
     vacia: texto.trim().length < 200,
   };
   const f = [], mas = (puntos, txt) => f.push({ puntos, txt });
+  if (caida) mas(20, 'La web está vacía o sin terminar');
   if (!s.reserva.length) mas(30, 'No se ve reserva online con hora real'); else mas(0, `Ya usa ${s.reserva.join(', ')}`);
   if (!s.chat.length) mas(15, 'Sin asistente que conteste solo');
   if (!s.whatsapp) mas(10, 'Sin botón de WhatsApp');
