@@ -148,7 +148,7 @@
 {"c":"OST","n":"Brujas","e":"Bruges","p":"Bélgica","k":"BE","g":[51.22,2.93],"w":3,"z":"Europe/Brussels","a":[["OST","Ostend"]]},
 {"c":"BRU","n":"Bruselas","e":"Brussels","p":"Bélgica","k":"BE","g":[50.85,4.35],"w":3,"z":"Europe/Brussels","a":[["BRU","National"],["CRL","Charleroi Brussels"]]},
 {"c":"BUH","n":"Bucarest","e":"Bucharest","p":"Rumanía","k":"RO","g":[44.44,26.1],"w":3,"z":"Europe/Bucharest","a":[["BBU","Baneasa"],["OTP","Otopeni Intl"]]},
-{"c":"BUD","n":"Buda","e":"Budapest","p":"Hungría","k":"HU","g":[47.5,19.04],"w":3,"z":"Europe/Budapest","a":[["BUD","Ferihegy"]]},
+{"c":"BUD","n":"Budapest","e":"Budapest","p":"Hungría","k":"HU","g":[47.5,19.04],"w":3,"z":"Europe/Budapest","a":[["BUD","Ferihegy"]]},
 {"c":"BUE","n":"Buenos Aires","p":"Argentina","k":"AR","g":[-34.61,-58.37],"w":3,"z":"America/Argentina/Buenos_Aires","a":[["AEP","Arpt. Jorge Newbery"],["EZE","Ministro Pistarini"]]},
 {"c":"BUF","n":"Búfalo","e":"Buffalo","p":"EE. UU.","k":"US","g":[42.89,-78.88],"w":3,"z":"America/New_York","a":[["BUF","Buffalo"]]},
 {"c":"BJA","n":"Bugía","e":"Bejaia","p":"Argelia","k":"DZ","g":[36.75,5.06],"w":3,"z":"Africa/Algiers","a":[["BJA","Bejaia"]]},

@@ -22,7 +22,8 @@ const porCiudad = Map.groupBy(aeropuertos.filter(a => a.iata_type === 'airport' 
 const peso = c => ({ large_airport: 3, medium_airport: 2 })[oficial.get(c)?.type] ?? 1;
 
 // «Ciudad de Madrid» → «Madrid», pero «Ciudad de México» se queda como está.
-const limpio = (n, k) => k === 'ES' ? n.replace(/^Ciudad de /, '') : n;
+const CORREGIDOS = { Buda: 'Budapest' }; // errores de la fuente
+const limpio = (n, k) => CORREGIDOS[n] ?? (k === 'ES' ? n.replace(/^Ciudad de /, '') : n);
 
 const lugares = [];
 for (const c of ciudades) {
