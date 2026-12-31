@@ -1,0 +1,7 @@
+index.html
+*.mp4
+.hyperframes/
+renders/
+work-*/
+.*hf-transaction*/
+.bruto*
