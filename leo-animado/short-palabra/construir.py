@@ -5,10 +5,10 @@ lee = lambda f: (D / f).read_text("utf8")
 g = lee("guion.js"); DUR = re.search(r"DUR = ([\d.]+)", g)[1]; G = json.loads(re.search(r"GUION = (\[.*\]);", g, re.S)[1])
 T = {c["id"]: c for c in G}
 # (efecto, inicio, duración, volumen)
-A = [("whoosh-short",0,.57,.3),("whoosh-short",4.2,.57,.6),("impact-bass-1",5.48,1.2,.8),("whoosh-short",7.2,.57,.35),("riser",7.95,1.15,.35),("impact-bass-2",9.06,.9,.45),
- ("whoosh-cinematic",9.6,1.2,.5),("splash",10.0,1.5,.8),("whoosh-short",11.95,.57,.3),("ping",13.45,.6,.4),("pop",14.24,.4,.8),("whoosh-short",15.2,.57,.45),
- ("riser",20.64,1.15,.35),("impact-bass-1",21.76,1.2,.5),("splash",25.08,.9,.5),("pop",25.8,.4,.3),("whoosh-short",29.95,.57,.35),
- ("ping",33.65,.6,.3),("ping",33.95,.6,.3),("ping",34.2,.6,.3),("whoosh-short",33.0,.57,.4),("impact-bass-2",37.32,.9,.5),("whoosh-short",38.35,.57,.5)]
+A = [("whoosh-short",0,.57,.3),("whoosh-short",4.2,.57,.6),("impact-bass-1",5.48,.55,.42),("whoosh-short",7.2,.57,.35),("riser",7.95,1.15,.35),("impact-bass-2",9.06,.5,.28),
+ ("whoosh-cinematic",9.6,1.2,.5),("splash",10.0,1.5,.5),("whoosh-short",11.95,.57,.3),("ping",13.45,.6,.4),("pop",14.24,.4,.8),("whoosh-short",15.2,.57,.45),
+ ("riser",20.64,1.15,.35),("impact-bass-1",21.76,.5,.25),("splash",25.08,.9,.5),("pop",25.8,.4,.3),("whoosh-short",29.95,.57,.35),
+ ("ping",33.65,.6,.3),("ping",33.95,.6,.3),("ping",34.2,.6,.3),("whoosh-short",33.0,.57,.4),("impact-bass-2",37.32,.5,.28),("whoosh-short",38.35,.57,.5)]
 i = 0
 for c in G:
     if c["q"] == "L":
